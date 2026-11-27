@@ -13,7 +13,7 @@ author: ["re4son",]
 
 - [데스크톱 환경 전환하기](#switch-desktop-environments)
 - [HiDPI](#hidpi)
-- [테마](#theme)
+- [테마](#테마)
 - [터미널이 표시되지 않을 때](#no-terminal-showing-up)
 - [언어 설정](#language-settings)
 - [피드백](#feedback)

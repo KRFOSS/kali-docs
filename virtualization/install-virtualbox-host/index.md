@@ -22,7 +22,7 @@ VirtualBox는 kali-rolling 저장소에서 공식적으로 사용할 수 있어�
 
 ### 준비
 
-VirtualBox 설치를 시도하기 전에 칼리 리눅스 버전이 [최신 상태](/docs/general-use/updating-kali/)인지, [apt 소스가 적절히 설정](/docs/general-use/kali-apt-sources/#default-network-repository-value)되어 있는지 확인하고 필요하면 머신을 재부팅하세요:
+VirtualBox 설치를 시도하기 전에 칼리 리눅스 버전이 [최신 상태](/docs/general-use/updating-kali/)인지, [apt 소스가 적절히 설정](/docs/general-use/kali-apt-sources/#기본-apt-네트워크-저장소-구성)되어 있는지 확인하고 필요하면 머신을 재부팅하세요:
 
 ```console
 kali@kali:~$ sudo apt update
