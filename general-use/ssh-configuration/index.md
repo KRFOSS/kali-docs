@@ -48,7 +48,7 @@ kali@kali:~$
 
 ## SSH 클라이언트: GSS-API 지원
 
-칼리 리눅스 2026.3부터 SSH 클라이언트에는 GSS-API 키 교환 지원이 포함되지 않아요.
+[칼리 리눅스 2026.3](/blog/kali-linux-2026-3-release/)부터 SSH 클라이언트에는 GSS-API 키 교환 지원이 포함되지 않아요.
 
 이 기능이 필요한 경우 대체 패키지인 `openssh-client-gssapi`를 설치하면 다시 사용할 수 있어요. 이 패키지는 기본 OpenSSH 패키지와 거의 동일하지만 GSS-API 패치가 적용되어 있어요. 자세한 내용은 <https://lists.debian.org/debian-devel/2024/04/msg00044.html>의 발표에서 확인할 수 있어요.
 
