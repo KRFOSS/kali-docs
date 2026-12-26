@@ -157,11 +157,11 @@ kali@kali:~$ cd kali-installer/
 kali@kali:~/kali-installer$ time ./build.sh \
   --verbose \
   --distribution kali-last-snapshot \
-  --version 2026.2 \
-  --subdir kali-2026.2
+  --version 2026.3 \
+  --subdir kali-2026.3
 [...]
 ***
-GENERATED KALI IMAGE: ./images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso
+GENERATED KALI IMAGE: ./images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso
 ***
 kali@kali:~/kali-installer$
 ```

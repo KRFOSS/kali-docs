@@ -29,7 +29,7 @@ This process will wipe out your microSD card. If you choose the wrong storage de
 {{% /notice %}}
 
 ```console
-$ xzcat kali-linux-2026.2-nanopi-neo-plus2-arm64.img.xz | sudo dd of=/dev/sdX bs=4M status=progress
+$ xzcat kali-linux-2026.3-nanopi-neo-plus2-arm64.img.xz | sudo dd of=/dev/sdX bs=4M status=progress
 ```
 
 This process can take a while, depending on your PC, your microSD card's speed, and the size of the Kali Linux image.
@@ -73,7 +73,7 @@ If you want to customize the Kali NanoPi NEO Plus2 image, including changes to t
 {{% /notice %}}
 
 ```console
-$ xzcat images/kali-linux-2026.2-nanopi-neo-plus2-arm64.img.xz | sudo dd of=/dev/sdX bs=4M status=progress
+$ xzcat images/kali-linux-2026.3-nanopi-neo-plus2-arm64.img.xz | sudo dd of=/dev/sdX bs=4M status=progress
 ```
 
 이 과정은 PC, 마이크로 SD 카드 속도 및 칼리 리눅스 이미지 크기에 따라 시간이 소요될 수 있습니다.
