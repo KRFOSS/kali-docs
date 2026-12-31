@@ -42,7 +42,8 @@ author: ["yesimxev",]
 
 Magisk **24.3**이 권장돼요.
 **OneOS**는 무선 인젝션을 사용할 때 권장돼요. 순정 WearOS에서는 재부팅 후 Nexmon 펌웨어나 라이브러리처럼 추가한 시스템 파일이 교체될 수 있어요.
-**업데이트:** [apk0mix5900](https://github.com/apk0mix5900)의 Nexmon Magisk 모듈 덕분에 이제 순정 WearOS2도 지원돼요.
+[apk0mix5900](https://github.com/apk0mix5900)의 Nexmon Magisk 모듈 덕분에 이제 순정 WearOS2도 지원돼요.
+**업데이트:** 2026.4 릴리스부터 [19flesh91](https://gitlab.com/19flesh91) 덕분에 넷헌터 앱이 원형 화면을 지원해요.
 
 - 부트로더로 다시 부팅하세요
 - vbmeta 인증 비활성화: `fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img`
@@ -75,7 +76,7 @@ Magisk **24.3**이 권장돼요.
 - 리커버리로 재부팅하세요
 - Install -> ADB Sideload을 선택하세요
 - `adb sideload`로 넷헌터 이미지를 플래시하세요
-- `adb sideload`를 사용하여 Magisk apk를 다시 설치하세요
+- `adb sideload`로 Magisk apk를 플래시하세요
 - 재부팅
 - `adb push libnexmonkali.so /sdcard`로 libnexmonkali.so를 워치에 복사하세요
 - adb 셸에서 `su -c 'cp /sdcard/libnexmonkali.so /data/local/nhsystem/kali-armhf/usr/lib/'`를 실행하여 chroot에 복사하세요
@@ -89,14 +90,14 @@ Magisk **24.3**이 권장돼요.
 - 휴대폰에서 넷헌터를 검색하세요
 - 선택 & 동기화
 
+## 이전 빌드에서 업데이트하기
+
+- **2026.4 설치 프로그램**에 포함된 새로운 **magiskboot** 때문에 루트를 잃었다면, 이 가이드의 **다운로드** 항목에 있는 설치 프로그램을 사용하세요. 깔끔하게 플래시하려면 첫 단계부터 다시 시작해야 할 수도 있어요.
+
 ## 업데이트 방법
 
-- 새 앱 버전이 나오면 NetHunter Store에서 [최신 넷헌터 앱](https://store.nethunter.com/NetHunter.apk)을 다운로드하세요
-- `adb install NetHunter.apk`로 업데이트하세요
-- **Update Metapackages** 실행 중 패키지 변경 이력 화면에서 멈추면, 넷헌터 앱의 WearHunter 또는 PC에서 워치로 키 입력을 보낼 수 있어요. 예를 들면 다음과 같아요:
-- 변경 이력 화면을 종료하려면 q 키 보내기: `adb shell input keyevent KEYCODE_Q`
-- 패키지 관리자의 설정을 설치하려면 1 키 보내기: `adb shell input keyevent KEYCODE_1`
-- ENTER 보내기: `adb shell input keyevent KEYCODE_ENTER`
+- 앱을 업데이트하려면 NetHunter Store에서 최신 앱을 확인하고 설치하세요
+- chroot의 칼리를 업데이트하려면 넷헌터 앱의 커스텀 명령어에서 **Update Metapackages**를 실행하세요
 
 ### 틱워치 프로 3에서 칼리 넷헌터를 즐기세요
 
@@ -108,7 +109,7 @@ Magisk **24.3**이 권장돼요.
   - [vbmeta 이미지](https://kali.download/nethunter-images/devices/rubyfish/vbmeta.img)
   - [dm-verity disabler](https://kali.download/nethunter-images/devices/rubyfish/Disable-DM-Verity_ForceEncrypt.zip)
   - [OneOS, Stock ROMs, Ultra addon and Mobvoi packages](https://kali.download/nethunter-images/devices/rubyfish/) _(선택)_
-  - [틱워치 프로 3 넷헌터 zip](https://www.kali.org/get-kali/#kali-mobile) - 아래로 스크롤하여 틱워치 프로 3을 찾으세요
+  - [틱워치 프로 3 넷헌터 zip](https://drive.google.com/file/d/1TKEneAbC2HV_u6yjvCih4B9dLJUTBbIO)
   - [Facer app for WearOS 2](https://kali.download/nethunter-images/devices/rubyfish/facer_wearos.zip)
   - [libnexmonkali.so](https://github.com/yesimxev/nethunter_files/raw/refs/heads/main/twp3/libnexmonkali.so)
 
@@ -116,7 +117,7 @@ Magisk **24.3**이 권장돼요.
 
 - [TotalCommander](https://www.totalcommander.ch/android/tcandroid323-armeabi.apk): Ducky script와 같은 항목을 선택할 때 유용하며, "adb install" 방법을 사용합니다
 다운로드 링크: https://www.totalcommander.ch/android/tcandroid323-armeabi.apk
-- Hijacker & Nexmon: [Magisk 모듈로](https://github.com/apk0mix5900/nexmon-twp3-magisk/releases/download/v1.2/nexmon-magisk-twp3-v1.2.zip) 또는 [수동으로](https://forums.kali.org/t/hijacker-on-ticwatch-pro-3-with-wireless-injection/6242) 설치하세요
+- Hijacker & Nexmon: [Magisk 모듈로](https://github.com/apk0mix5900/nexmon-twp3-magisk/releases/download/v1.2.1/nexmon-magisk-twp3-v1.2.1.zip) 또는 [수동으로](https://forums.kali.org/t/hijacker-on-ticwatch-pro-3-with-wireless-injection/6242) 설치하세요
 - [워드라이빙](https://forums.kali.org/t/wardriving-on-ticwatch-pro-3-series/16422)
 - [넷헌터 KeX](https://github.com/yesimxev/nethunter_files/raw/refs/heads/main/NetHunterKeX-watch.apk)
 
@@ -142,4 +143,4 @@ Magisk **24.3**이 권장돼요.
 
 ## 하드웨어 제한
 
-- 전원 공급이 부족하여 외부 어댑터는 사용할 수 없습니다. 다만, 이 커널치 추후 Y 케이블을 지원할 가능성은 있습니다!
+- 전원 공급이 부족하여 외부 어댑터는 사용할 수 없고, 전원을 공급하는 USB 허브를 사용하더라도 이 하드웨어는 USB 허브를 지원하지 않습니다.
